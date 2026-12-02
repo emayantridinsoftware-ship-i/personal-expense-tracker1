@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+# Personal financial records remain local and must not be committed.
+data/*.txt
