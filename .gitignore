@@ -10,4 +10,6 @@ htmlcov/
 .vscode/*
 !.vscode/extensions.json
 # Personal financial records remain local and must not be committed.
-data/*.txt
+# Ignore all personal financial data
+data/*
+!data/.gitkeep
